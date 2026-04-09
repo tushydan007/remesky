@@ -18,7 +18,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 const contactInfo = [
   { icon: Mail, label: "Email", value: "bookings@remesky.com" },
   { icon: Phone, label: "Phone", value: "+234 803 749 2974" },
-  { icon: MapPin, label: "Location", value: "Lagos, Nigeria" },
+  { icon: MapPin, label: "Location", value: "FCT Abuja, Nigeria" },
   { icon: Clock, label: "Available", value: "Mon - Sun, 9AM - 11PM" },
 ];
 
