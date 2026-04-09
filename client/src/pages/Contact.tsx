@@ -17,7 +17,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 
 const contactInfo = [
   { icon: Mail, label: "Email", value: "bookings@remesky.com" },
-  { icon: Phone, label: "Phone", value: "+234 801 234 5678" },
+  { icon: Phone, label: "Phone", value: "+234 803 749 2974" },
   { icon: MapPin, label: "Location", value: "Lagos, Nigeria" },
   { icon: Clock, label: "Available", value: "Mon - Sun, 9AM - 11PM" },
 ];
@@ -120,7 +120,7 @@ export default function Contact() {
               <form
                 onSubmit={handleSubmit(onSubmit)}
                 noValidate
-                className="bg-surface-900/50 backdrop-blur-sm border border-surface-800 rounded-2xl p-5 sm:p-8 space-y-6"
+                className="bg-surface-900/50 backdrop-blur-sm border border-surface-800 rounded-2xl p-6 sm:p-8 space-y-5"
               >
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <Input
