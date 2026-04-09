@@ -78,8 +78,13 @@ if DATABASE_URL:
 else:
     DATABASES = {
         "default": {
-            "ENGINE": "django.db.backends.sqlite3",
-            "NAME": BASE_DIR / "db.sqlite3",
+            "ENGINE": "django.db.backends.postgresql",
+            "NAME": "remesky",
+            "USER": "postgres",
+            "PASSWORD": "collenchyma007",     
+            "HOST": "localhost",
+            "PORT": "5432",
+            
         },
     }
 
