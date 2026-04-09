@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+client/build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+server/.venv/
+server/venv/
+server/db.sqlite3
+server/db.sqlite3-journal
+server/staticfiles/
+server/media/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
