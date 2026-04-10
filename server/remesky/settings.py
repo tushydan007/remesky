@@ -32,6 +32,7 @@ INSTALLED_APPS = [
     "corsheaders",
     "django_filters",
     # Local
+    "authentication.apps.AuthenticationConfig",
     "bookings.apps.BookingsConfig",
 ]
 
