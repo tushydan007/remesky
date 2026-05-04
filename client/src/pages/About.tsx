@@ -16,7 +16,7 @@ const milestones = [
     year: "2018",
     title: "The Beginning",
     description:
-      "Started DJing at local events and small house parties in Lagos.",
+      "Started DJing at local events and small house parties in Abuja.",
   },
   {
     year: "2019",
